@@ -1,2 +1,3 @@
 # Atharv-web-demo
-This is my first GitHub Repository
+This is my first Git Repository
+Author - Atharv Tijare
